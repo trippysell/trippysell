@@ -21,7 +21,7 @@
 
 ### SELECTED PROJECTS
 
-- **[pportfolio](https://github.com/trippysell/SSAIR)** — один из учебных проектов
+- **[SSAIR](https://github.com/trippysell/SSAIR)** — один из учебных проектов
 - **[rage-bank](https://github.com/trippysell/rage-bank)** — учебная банковская система для RAGE MP
 - **[ISS](https://iss-security-shop.vercel.app/)** - сайт созданый для клиента
 
