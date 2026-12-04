@@ -10,8 +10,8 @@
 
 ### PROFILE
 
-Развиваюсь в веб-разработке и создаю проекты на стыке интерфейса и серверной логики.
-Сейчас изучаю JavaScript, React, Node.js и PostgreSQL.
+Я веб-разработчик и создаю проекты на стыке интерфейса и серверной логики.
+Сейчас изучаю React, TypeScript Node.js и PostgreSQL.
 
 ### STACK
 
@@ -21,8 +21,9 @@
 
 ### SELECTED PROJECTS
 
-- **[pportfolio](https://github.com/trippysell/pportfolio)** — персональный сайт-портфолио
+- **[pportfolio](https://github.com/trippysell/SSAIR)** — один из учебных проектов
 - **[rage-bank](https://github.com/trippysell/rage-bank)** — учебная банковская система для RAGE MP
+- **[ISS](https://iss-security-shop.vercel.app/)** - сайт созданый для клиента
 
 ### GITHUB
 
