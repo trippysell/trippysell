@@ -1,34 +1,60 @@
 <div align="center">
 
-<img src="https://capsule-render.vercel.app/api?type=rect&color=0d0d0d&height=150&section=header&text=TRIPPYSELL&fontSize=42&fontColor=F5C518&fontAlignY=52&animation=fadeIn" alt="TRIPPYSELL" />
+```text
+                 /\
+                /  \
+           ____/____\____
+          |               |
+          |               |
+          |               |
+          |_______________|
+              |       |
+              |       |
+              |_______|
+```
 
-**BACKEND DEVELOPER · FULLSTACK IN PROGRESS**
+# Денис — Backend-разработчик
+
+**Node.js · Express.js · MySQL · Docker**
+
+🌸
 
 </div>
 
----
+## Технологии и инструменты
 
-### PROFILE
+- **Backend:** Node.js, Express.js
+- **Базы данных:** MySQL, SQL
+- **Инструменты:** Git, GitHub, Docker, Docker Compose
+- **Дополнительно:** REST API, MySQL2
 
-Я backend разработчик с опытом командной работы и участия в разработке 
-внутреннего веб-портала. Использовал Node.js, Express, JavaScript, PostgreSQL, MySQL, REST 
-API, Docker и Git. Разрабатывал серверную и клиентскую части веб-приложений; также 
-рассматриваю задачи в fullstack- и frontend-направлениях
+## Навыки
 
-### STACK
+- Разработка серверной логики и REST API
+- Валидация входных данных и обработка ошибок
+- Асинхронное программирование в JavaScript
+- Проектирование реляционных баз данных и написание SQL-запросов
+- Подключение приложений к базам данных
+- Реализация аутентификации и авторизации
+- Написание автоматических тестов
+- Контейнеризация и запуск приложений с Docker
+- Работа с Git в команде
 
-<div align="center">
-  <img src="https://skillicons.dev/icons?i=html,css,js,react,nodejs,express,postgres,mysql,git,docker&theme=light" alt="HTML, CSS, JavaScript, React, Node.js, Express, PostgreSQL, MySQL, Git, Docker" />
-</div>
+## Проекты
 
-### SELECTED PROJECTS
+### RAGE MP Bank
 
-- **[SSAIR](https://github.com/trippysell/SSAIR)** — один из учебных проектов
-- **[rage-bank](https://github.com/trippysell/rage-bank)** — учебная банковская система для RAGE MP
-- **[ISS](https://iss-security-shop.vercel.app/)** - сайт созданый для клиента
+Учебный backend-проект банковской системы для игрового сервера RAGE MP. В проекте отрабатываю разработку серверной логики, взаимодействие с MySQL, валидацию данных и безопасную обработку банковских операций.
 
----
+- **Репозиторий:** [github.com/trippysell/rage-bank](https://github.com/trippysell/rage-bank)
+- **Стек:** Node.js, MySQL, MySQL2, Docker Compose
 
-<div align="center">
-  <sub>BUILDING · LEARNING · IMPROVING</sub>
-</div>
+## Сейчас изучаю
+
+Middleware, транзакции, целостность данных, индексы и оптимизацию SQL-запросов, хеширование паролей, защиту API, отладку и логирование серверных приложений, интеграцию с внешними API и конфигурацию через переменные окружения.
+
+## Контакты
+
+- **GitHub:** [github.com/trippysell](https://github.com/trippysell)
+- **Telegram:** добавь ссылку, если хочешь указать
+- **Email:** добавь рабочий адрес
