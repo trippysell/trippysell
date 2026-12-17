@@ -2,7 +2,7 @@
 
 <img src="https://capsule-render.vercel.app/api?type=rect&color=0d0d0d&height=150&section=header&text=TRIPPYSELL&fontSize=42&fontColor=F5C518&fontAlignY=52&animation=fadeIn" alt="TRIPPYSELL" />
 
-**FRONTEND DEVELOPER · FULLSTACK IN PROGRESS**
+**BACKEND DEVELOPER · FULLSTACK IN PROGRESS**
 
 </div>
 
@@ -10,8 +10,10 @@
 
 ### PROFILE
 
-Я веб-разработчик и создаю проекты на стыке интерфейса и серверной логики.
-Сейчас изучаю React, TypeScript Node.js и PostgreSQL.
+Я backend разработчик с опытом командной работы и участия в разработке 
+внутреннего веб-портала. Использовал Node.js, Express, JavaScript, PostgreSQL, MySQL, REST 
+API, Docker и Git. Разрабатывал серверную и клиентскую части веб-приложений; также 
+рассматриваю задачи в fullstack- и frontend-направлениях
 
 ### STACK
 
